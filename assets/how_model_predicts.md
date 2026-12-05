@@ -18,7 +18,7 @@ Example: the esophagus is SILENT in the report.
 
 ---
 
-## Key words
+## Input
 
 - **Silent region**: the report says nothing about it. The model fills **every** silent region (all 9 regions).
 - **Own image**: the region's OrganLens vector. The main evidence, like a doctor looking at the organ itself.
@@ -43,7 +43,7 @@ so their scores are the most reliable. The model still fills all silent regions.
 
 ---
 
-## Update (Nov 27): geometry in the final model
+## Update: geometry in the final model
 
 The geometry ablation (3 seeds) showed that distance / touching give **no reliable gain** at the 9-region level,
 so the final model uses **geometry = none**: the region embedding already tells the model which organs are
